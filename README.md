@@ -1,4 +1,3 @@
-# docker-aws-flask-deployment
 #  Dockerized Flask App on AWS EC2
 
 ##  Project Overview
