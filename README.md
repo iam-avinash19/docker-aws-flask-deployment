@@ -1,19 +1,19 @@
 # docker-aws-flask-deployment
 # 🚀 Dockerized Flask App on AWS EC2
 
-## 📌 Project Overview
+##  Project Overview
 
 This project demonstrates how to containerize a simple Python Flask application using Docker and deploy it on an AWS EC2 instance.
 
 ---
 
-## 🧠 Architecture
+##  Architecture
 
 Local Machine → Docker → AWS EC2 → Web Access
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * Python (Flask)
 * Docker
@@ -21,7 +21,7 @@ Local Machine → Docker → AWS EC2 → Web Access
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 .
@@ -32,7 +32,7 @@ Local Machine → Docker → AWS EC2 → Web Access
 
 ---
 
-## 🐳 Docker Setup
+##  Docker Setup
 
 ### Build Image
 
@@ -48,7 +48,7 @@ docker run -d -p 5000:5000 myapp
 
 ---
 
-## ☁️ AWS Deployment Steps
+##  AWS Deployment Steps
 
 1. Launch EC2 instance (Ubuntu)
 2. Open ports 22 and 5000
@@ -58,7 +58,7 @@ docker run -d -p 5000:5000 myapp
 
 ---
 
-## 🌐 Access Application
+##  Access Application
 
 ```
 http://<EC2-PUBLIC-IP>:5000
@@ -66,7 +66,7 @@ http://<EC2-PUBLIC-IP>:5000
 
 ---
 
-## 🎯 Key Features
+##  Key Features
 
 * Containerized Python app
 * Cloud deployment on AWS
@@ -74,7 +74,7 @@ http://<EC2-PUBLIC-IP>:5000
 
 ---
 
-## 🧠 Learnings
+##  Learnings
 
 * Docker basics
 * EC2 deployment
@@ -82,7 +82,7 @@ http://<EC2-PUBLIC-IP>:5000
 
 ---
 
-## 💼 Author
+##  Author
 
 Avinash Bagul
 
